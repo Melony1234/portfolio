@@ -85,7 +85,7 @@ img{max-width:100%;display:block}
       <div>
         <h1>Dean Marshall</h1>
         <p class="role">Game design student</p>
-        <p class="lead">I design levels and mechanics, then build them fast in Unreal Engine and Unity to find out if they're fun. Six of my prototypes are playable right now.</p>
+        <p class="lead">I design levels and mechanics, then build them fast in Unreal Engine and Unity to find out if they're fun. Seven of my games and prototypes are playable right now.</p>
         <div class="cta"><a class="btn" href="#games">Press start &#9654;</a><a class="btn alt" href="#grades">Achievements</a></div>
       </div>
       <aside class="sheet px" aria-label="Player card">
@@ -103,7 +103,7 @@ img{max-width:100%;display:block}
       </aside>
     </div>
     <div class="hud">
-      <div><b>6</b><span>games and prototypes</span></div>
+      <div><b>7</b><span>games and prototypes</span></div>
       <div><b>2</b><span>engines: Unreal and Unity</span></div>
       <div><b>1</b><span>Global Game Jam, 2026</span></div>
       <div><b>D</b><span>Distinction in Computer Game Design</span></div>
@@ -115,7 +115,7 @@ img{max-width:100%;display:block}
 <style>
 .pick{background:var(--deep);padding-top:26px}
 .pick h2{font-size:clamp(20px,2.6vw,28px);color:var(--yel)}
-.select{margin-top:34px;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
+.select{margin-top:34px;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:14px}
 .tile{position:relative;text-decoration:none;display:flex;flex-direction:column;gap:8px}
 .tile .shot{aspect-ratio:1;border:4px solid var(--ink);background:#000;overflow:hidden;box-shadow:6px 6px 0 #000;transition:transform .15s}
 .tile .shot img,.tile .shot svg{width:100%;height:100%;object-fit:cover}
@@ -125,7 +125,7 @@ img{max-width:100%;display:block}
 .tile.on::before{content:"";position:absolute;top:-24px;left:50%;margin-left:-8px;border:8px solid transparent;border-top:12px solid var(--yel);animation:bob 1s steps(2) infinite}
 @keyframes bob{50%{transform:translateY(5px)}}
 .lv{position:absolute;top:8px;left:8px;background:var(--yel);color:#1a0f2e;font:700 12px/1 Silkscreen,monospace;padding:5px 6px}
-@media(max-width:900px){.select{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:34px}}
+@media(max-width:1000px){.select{grid-template-columns:repeat(4,minmax(0,1fr));row-gap:34px}}
 @media(max-width:520px){.select{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 <section class="pick band">
@@ -143,6 +143,9 @@ img{max-width:100%;display:block}
 .pic{background:#000;position:relative;min-height:300px}
 .pic img,.pic svg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .pic.fit img{object-fit:contain;image-rendering:pixelated}
+.pic.wide img,.tile .shot.wide img{object-fit:contain;image-rendering:auto}
+.myrole{margin:0;font-weight:500}
+.myrole b{font:400 13px/1.4 Silkscreen,monospace;color:var(--yel);margin-right:8px}
 .pic::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(0,0,0,.22) 0 2px,transparent 2px 4px);pointer-events:none}
 .pic .lvl{position:absolute;z-index:1;left:0;bottom:18px;background:var(--pink);color:#fff;font:700 14px/1 Silkscreen,monospace;padding:8px 12px}
 .body{padding:clamp(20px,3vw,34px);display:flex;flex-direction:column;gap:14px}
@@ -164,7 +167,7 @@ kbd{font:700 13px/1 Rubik,sans-serif;border:2px solid var(--line);border-bottom-
 <section class="band" id="games">
   <div class="wrap">
     <h2>Games and prototypes</h2>
-    <p class="sub">Each project starts with a constraint or theme from a university brief and a design question I set myself, then a playable prototype built to answer it.</p>
+    <p class="sub">Each project starts with a constraint or theme from a university brief and a design question I set myself, then a playable prototype built to answer it. Level 7 is my Global Game Jam team game.</p>
     <div class="list" id="list"></div>
   </div>
 </section>
@@ -195,7 +198,7 @@ kbd{font:700 13px/1 Rubik,sans-serif;border:2px solid var(--line);border-bottom-
       <p>I've built my skills in Unreal Engine and Unity at BCU and at college before that. My recent modules have covered rapid prototyping, game studio production and UI/UX design, and I'm looking for opportunities in game design.</p>
       <h3 class="h3" style="margin-top:32px">Quest log</h3>
       <ul class="quest" style="margin-top:0">
-        <li><div><b>Global Game Jam 2026</b><span>Built a jam game as part of a team</span></div></li>
+        <li><div><b>Global Game Jam 2026</b><span>Concept artist on Thirty Minutes, made by a team of five</span></div></li>
         <li><div><b>Rapid Prototype Development</b><span>A new playable prototype for each brief, all on this page</span></div></li>
         <li><div><b>Game studio production and UI/UX</b><span>University modules on working as a studio and designing interfaces</span></div></li>
         <li class="open"><div><b>Next quest: a game design role</b><span>Open to placements, jams and collaborations</span></div></li>
@@ -329,17 +332,21 @@ const G=[
  {id:"dodge-and-roll-video-game",t:"Dodge and Roll! (Video Game)",img:"img/drv.jpg",url:"https://mel-2.itch.io/dodge-and-roll-video-game",kind:"Board-to-digital prototype",tags:["Adaptation","Single player","Enemy AI"],pix:1,
   q:"Can I translate my board game idea into a video game?",
   d:"A digital take on the Dodge and Roll board game. This early single-player build has the rolling and movement mechanic, enemy AI and damage working. I'd like to expand it further.",
-  pair:"dodge-and-roll-board-game",pairT:"the board game it's based on"}
+  pair:"dodge-and-roll-board-game",pairT:"the board game it's based on"},
+ {id:"thirty-minutes",t:"Thirty Minutes",img:"img/tm.jpg",url:"https://tysondog123.itch.io/thirty-minutes",kind:"Game jam team game",tags:["Global Game Jam 2026","Theme: mask","Text-based survival","Unity","Team of 5"],wide:1,
+  role:"Concept artist and play tester",
+  q:null,d:"A text-based survival game in the spirit of The Oregon Trail, made in a team of five for Global Game Jam 2026. Thrown from your snow bike into Arctic conditions without your face covering, you have thirty minutes before the exposure becomes deadly. It plays in the browser."}
 ];
 const esc=s=>String(s).replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[m]);
 const ph=`<svg viewBox="0 0 120 120" preserveAspectRatio="xMidYMid slice" aria-hidden="true" shape-rendering="crispEdges"><rect width="120" height="120" fill="#2b1457"/><rect y="96" width="120" height="24" fill="#12082a"/><rect x="8" y="70" width="34" height="8" fill="#ff3d7f"/><rect x="58" y="52" width="30" height="8" fill="#ff3d7f"/><rect x="94" y="78" width="22" height="8" fill="#ff3d7f"/><rect x="18" y="50" width="10" height="14" fill="#ffd23f"/><rect x="20" y="46" width="6" height="6" fill="#ffd23f"/><rect x="28" y="54" width="8" height="3" fill="#fff"/><rect x="42" y="55" width="4" height="2" fill="#fff"/><rect x="52" y="55" width="4" height="2" fill="#fff"/><rect x="68" y="38" width="12" height="14" fill="#7b4fd6"/><rect x="70" y="42" width="3" height="3" fill="#fff"/></svg>`;
 const pic=g=>g.img?`<img src="${esc(g.img)}" alt="Screenshot of ${esc(g.t)}" loading="lazy"${g.pix?' style="image-rendering:pixelated"':''}>`:ph;
-document.getElementById('select').innerHTML=G.map((g,i)=>`<a class="tile${i?'':' on'}" href="#${esc(g.id)}"><span class="shot">${pic(g)}</span><span class="lv">${i+1}</span><b>${esc(g.t)}</b><small>${esc(g.kind)}</small></a>`).join('');
+document.getElementById('select').innerHTML=G.map((g,i)=>`<a class="tile${i?'':' on'}" href="#${esc(g.id)}"><span class="shot${g.wide?' wide':''}">${pic(g)}</span><span class="lv">${i+1}</span><b>${esc(g.t)}</b><small>${esc(g.kind)}</small></a>`).join('');
 document.getElementById('list').innerHTML=G.map((g,i)=>`<article class="card px" id="${esc(g.id)}">
- <div class="pic${g.pix?' fit':''}"><span class="lvl">Level ${i+1}</span>${pic(g)}</div>
+ <div class="pic${g.pix?' fit':''}${g.wide?' wide':''}"><span class="lvl">Level ${i+1}</span>${pic(g)}</div>
  <div class="body">
   <div class="tags">${[g.kind,...g.tags].map(t=>`<span>${esc(t)}</span>`).join('')}</div>
   <h3>${esc(g.t)}</h3>
+  ${g.role?`<p class="myrole"><b>My role</b>${esc(g.role)}</p>`:''}
   ${g.q?`<p class="q"><b>Design question</b>${esc(g.q)}</p>`:''}
   <p class="d">${esc(g.d)}</p>
   ${g.c?`<div class="ctl">Controls: ${g.c.map(k=>`<kbd>${esc(k)}</kbd>`).join(' ')}</div>`:''}
